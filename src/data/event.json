@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1768740104463-5885",
+    "title": "Test Event",
+    "description": "Desc",
+    "date": "2026-01-18",
+    "time": "10:00",
+    "organizer": "org@example.com",
+    "participants": [
+      "attendee@example.com"
+    ]
+  }
+]

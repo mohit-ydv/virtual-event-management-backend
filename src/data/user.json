@@ -1,0 +1,12 @@
+[
+  {
+    "username": "org@example.com",
+    "password": "$2b$10$/voeiPqP9Jc6uXRJzc8YXOwQOdhhlX54ckP/gLXL1ETZ8s3DLBMfm",
+    "role": "organizer"
+  },
+  {
+    "username": "attendee@example.com",
+    "password": "$2b$10$Ska3tmfsh8EpFe65vQNGmOy5QV6fkUVegY4DnVhQqRHbV7c8tJkiK",
+    "role": "attendee"
+  }
+]
